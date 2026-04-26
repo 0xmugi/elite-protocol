@@ -1,0 +1,12 @@
+{
+  "project_name": "ELITE — Protocol",
+  "repo_url": "https://github.com/0xmugi/elite-protocol.git",
+  "commit_sha": "f9deb08a9a1643f025a5fe70be9b2fdf45fc6941",
+  "rollup_chain_id": "elite-1",
+  "deployed_address": "0x010b0DC899564443ac322e404A463Ea4d65757cb",
+  "vm": "evm",
+  "native_feature": "auto-signing",
+  "core_logic_path": "src/lib/minibank.ts",
+  "native_feature_frontend_path": "src/components/WalletProviderInner.tsx",
+  "demo_video_url": "https://youtu.be/UKTRhj4MGPw"
+}

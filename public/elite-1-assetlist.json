@@ -1,0 +1,92 @@
+{
+  "chain_name": "elite-1",
+  "assets": [
+    {
+      "description": "Native gas token for the ELITE minievm rollup.",
+      "denom_units": [
+        {
+          "denom": "ELT",
+          "exponent": 18
+        }
+      ],
+      "base": "ELT",
+      "name": "Elite",
+      "display": "ELT",
+      "symbol": "ELT",
+      "decimals": 18,
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/shiooo02/elite-protocol-inita/refs/heads/main/public/logo.png",
+        "svg": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.svg"
+      }
+    },
+    {
+      "description": "Initia native token.",
+      "denom_units": [
+        {
+          "denom": "uinit",
+          "exponent": 0
+        },
+        {
+          "denom": "INIT",
+          "exponent": 6
+        }
+      ],
+      "base": "uinit",
+      "name": "Initia",
+      "display": "INIT",
+      "symbol": "INIT",
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.png",
+        "svg": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.svg"
+      }
+    },
+    {
+      "description": "Mock ETH ERC-20 token on the ELITE testnet. Used for swapping and lending in the ELITE DeFi protocol.",
+      "denom_units": [
+        {
+          "denom": "evm/0xd9bc4964454D8Eb64c9EA5958b3FB400a43b31A5",
+          "exponent": 0
+        },
+        {
+          "denom": "ETH",
+          "exponent": 18
+        }
+      ],
+      "base": "evm/0xd9bc4964454D8Eb64c9EA5958b3FB400a43b31A5",
+      "name": "Mock ETH",
+      "display": "ETH",
+      "symbol": "ETH",
+      "decimals": 18,
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.png",
+        "svg": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.svg"
+      },
+      "type_asset": "erc20",
+      "address": "0xd9bc4964454D8Eb64c9EA5958b3FB400a43b31A5"
+    },
+    {
+      "description": "Mock USDC ERC-20 token on the ELITE testnet. Used for swapping and lending in the ELITE DeFi protocol.",
+      "denom_units": [
+        {
+          "denom": "evm/0x3aD8284aF57006B98A1c67664fC44BCf3CfD6A00",
+          "exponent": 0
+        },
+        {
+          "denom": "USDC",
+          "exponent": 18
+        }
+      ],
+      "base": "evm/0x3aD8284aF57006B98A1c67664fC44BCf3CfD6A00",
+      "name": "Mock USDC",
+      "display": "USDC",
+      "symbol": "USDC",
+      "decimals": 18,
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.png",
+        "svg": "https://raw.githubusercontent.com/initia-labs/initia-registry/main/testnets/initia/images/initia.svg"
+      },
+      "type_asset": "erc20",
+      "address": "0x3aD8284aF57006B98A1c67664fC44BCf3CfD6A00"
+    }
+  ]
+}
